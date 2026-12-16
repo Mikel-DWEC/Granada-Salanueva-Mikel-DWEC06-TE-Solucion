@@ -1,0 +1,83 @@
+.navbar {
+  background-color: var(--color-superficie);
+  border-bottom: 2px solid var(--color-borde);
+  box-shadow: var(--sombra-suave);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Estilo del Logo */
+.navbar-logo {
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-texto);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.02);
+}
+
+.navbar-logo span {
+  color: var(--color-primario);
+}
+
+/* Contenedor de enlaces */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Enlaces normales */
+.navbar-links a {
+  text-decoration: none;
+  color: var(--color-texto);
+  font-weight: 500;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.navbar-links a:hover {
+  background-color: var(--color-fondo);
+  color: var(--color-primario);
+}
+
+/* Clase automática cuando la ruta está activa */
+.navbar-links a.activo {
+  background-color: rgba(217, 78, 52, 0.12);
+  color: var(--color-primario);
+  font-weight: 600;
+}
+
+/* Botón destacado para "Nueva receta" */
+.navbar-links a.btn-nueva {
+  background-color: var(--color-primario);
+  color: #ffffff;
+  font-weight: 600;
+  margin-left: 0.4rem;
+}
+
+.navbar-links a.btn-nueva:hover,
+.navbar-links a.btn-nueva.activo {
+  background-color: var(--color-primario-hover);
+  color: #ffffff;
+}

@@ -1,0 +1,15 @@
+/* Hace que la app ocupe al menos el 100% de la altura de la ventana */
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* El contenedor principal crece para ocupar el espacio sobrante */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}

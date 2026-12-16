@@ -1,0 +1,17 @@
+<header class="navbar">
+  <div class="navbar-contenedor">
+    <!-- Logo clicable a la izquierda -->
+    <a class="navbar-logo" [routerLink]="['/']">
+      🍳 <span>Sukalde Goxoa</span>
+    </a>
+
+    <!-- Enlaces de navegación a la derecha -->
+    <nav class="navbar-links">
+      <a [routerLink]="['/']" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+      <a [routerLink]="['/recetas']" routerLinkActive="activo">Recetas</a>
+      <a [routerLink]="['/categorias']" routerLinkActive="activo">Categorías</a>
+      <a [routerLink]="['/nueva-receta']" routerLinkActive="activo" class="btn-nueva">+ Nueva receta</a>
+      <a [routerLink]="['/acerca-de']" routerLinkActive="activo">Acerca de</a>
+    </nav>
+  </div>
+</header>

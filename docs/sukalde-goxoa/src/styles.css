@@ -1,0 +1,28 @@
+/* Variables de color de Sukalde Goxoa */
+:root {
+  --color-primario: #d94e34;       /* Rojo tomate / terracota */
+  --color-primario-hover: #b83d26;
+  --color-secundario: #3a6b4c;     /* Verde albahaca */
+  --color-fondo: #faf8f5;          /* Crema muy suave */
+  --color-superficie: #ffffff;     /* Blanco puro para tarjetas y navbar */
+  --color-texto: #2b2d2f;          /* Gris carbón */
+  --color-texto-suave: #666b70;
+  --color-borde: #e5e0d8;
+  --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --radio-borde: 10px;
+}
+
+/* Reseteo básico para evitar márgenes raros del navegador */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+}
