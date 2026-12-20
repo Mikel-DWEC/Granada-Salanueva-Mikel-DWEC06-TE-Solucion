@@ -1,11 +1,10 @@
-/* Estilos del pie de página - Estilo Sukalde Goxoa */
 .pie-pagina {
-  background-color: #1f3327; /* Verde albahaca profundo */
-  color: #e8e4dc;            /* Crema cálido */
+  background-color: #1f3327;
+  color: #e8e4dc;
   text-align: center;
   padding: 1.25rem 1rem;
   font-size: 0.9rem;
-  border-top: 3px solid var(--color-primario); /* Línea superior terracota */
+  border-top: 3px solid var(--color-primario);
   letter-spacing: 0.3px;
 }
 
@@ -14,6 +13,6 @@
 }
 
 .pie-pagina span {
-  color: #f4a261; /* Toque cálido para destacar el nombre de la app */
+  color: #f4a261;
   font-weight: 600;
 }

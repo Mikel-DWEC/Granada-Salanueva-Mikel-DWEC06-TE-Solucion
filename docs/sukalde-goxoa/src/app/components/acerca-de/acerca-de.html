@@ -1,1 +1,32 @@
-<p>acerca-de works!</p>
+<section class="acerca-contenedor">
+  <div class="acerca-card">
+    <span class="acerca-etiqueta">Proyecto Académico · DWEC06</span>
+    <h1>Sobre Sukalde Goxoa</h1>
+    <p class="acerca-intro">
+      <strong>Sukalde Goxoa</strong> es una aplicación web desarrollada como Single Page Application (SPA)
+      para la gestión integral de recetas de cocina, conectada a una API REST externa para realizar
+      operaciones CRUD completas.
+    </p>
+
+    <div class="acerca-bloques">
+      <div class="bloque-info">
+        <h2>🛠️ Arquitectura y Tecnologías</h2>
+        <ul>
+          <li><strong>Framework:</strong> Angular (estructura modular con <code>@NgModule</code> y sistema de rutas dinámico).</li>
+          <li><strong>Lenguaje:</strong> TypeScript con modelos de datos tipados y servicios Singleton.</li>
+          <li><strong>API REST:</strong> Consumo de endpoints externos mediante <code>HttpClient</code> y Observables.</li>
+          <li><strong>Diseño:</strong> CSS moderno responsive basado en variables personalizadas, Grid y Flexbox.</li>
+        </ul>
+      </div>
+
+      <div class="bloque-info">
+        <h2>👨‍💻 Autoría</h2>
+        <p>
+          Desarrollado por <strong>Mikel Granada</strong> para la Tarea de Evaluación de la Unidad 6
+          de <em>Desarrollo Web en Entorno Cliente (DWEC)</em>.
+        </p>
+        <a [routerLink]="['/recetas']" class="btn-volver-recetas">Ir al recetario →</a>
+      </div>
+    </div>
+  </div>
+</section>

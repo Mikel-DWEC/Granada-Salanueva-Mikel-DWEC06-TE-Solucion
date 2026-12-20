@@ -1,1 +1,36 @@
-<p>inicio works!</p>
+<section class="inicio-contenedor">
+  <!-- Cabecera principal (Hero) -->
+  <div class="hero-card">
+    <span class="hero-badge">🍳 Recetario Digital · Sukalde Goxoa</span>
+    <h1>Descubre, organiza y comparte tus mejores recetas</h1>
+    <p>
+      Explora platos de cocinas de todo el mundo, consulta sus ingredientes paso a paso
+      y guarda tus propias creaciones culinarias en un solo lugar.
+    </p>
+    <div class="hero-acciones">
+      <a [routerLink]="['/recetas']" class="btn-primario">Explorar recetas</a>
+      <a [routerLink]="['/nueva-receta']" class="btn-secundario">+ Añadir nueva receta</a>
+    </div>
+  </div>
+
+  <!-- Tarjetas de características -->
+  <div class="features-grid">
+    <article class="feature-card">
+      <div class="feature-icono">🌍</div>
+      <h3>Cocina Internacional</h3>
+      <p>Desde pasta italiana hasta curry tailandés o platos tradicionales, con tiempos y calorías detallados.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icono">🔍</div>
+      <h3>Búsqueda y Filtros</h3>
+      <p>Encuentra rápidamente lo que te apetece cocinar filtrando por tipo de cocina, dificultad o nombre.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icono">✍️</div>
+      <h3>Gestión Completa</h3>
+      <p>Crea nuevas recetas, edita los ingredientes de tus platos favoritos o elimina las que ya no necesites.</p>
+    </article>
+  </div>
+</section>

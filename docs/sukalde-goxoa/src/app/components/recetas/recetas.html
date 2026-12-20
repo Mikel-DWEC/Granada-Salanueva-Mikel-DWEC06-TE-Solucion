@@ -1,1 +1,31 @@
-<p>recetas works!</p>
+<section class="recetas-contenedor">
+  <h1>Nuestras Recetas</h1>
+
+  <!-- Mensaje mientras llegan los datos de la API -->
+  <p *ngIf="listaRecetas.length === 0" class="mensaje-carga">
+    Cargando recetas deliciosas...
+  </p>
+
+  <!-- Cuadrícula de tarjetas de recetas -->
+  <div class="recetas-grid" *ngIf="listaRecetas.length > 0">
+    <article class="receta-card" *ngFor="let receta of listaRecetas">
+      <img [src]="receta.image" [alt]="receta.name" class="receta-imagen" />
+      
+      <div class="receta-contenido">
+        <span class="receta-etiqueta">{{ receta.cuisine }} · {{ receta.difficulty }}</span>
+        <h2>{{ receta.name }}</h2>
+        
+        <p class="receta-meta">
+          ⏱️ {{ receta.prepTimeMinutes + receta.cookTimeMinutes }} min | 
+          🍽️ {{ receta.servings }} raciones | 
+          ⭐ {{ receta.rating }}
+        </p>
+
+        <!-- Botones preparados para los siguientes ejercicios (Detalle, Editar, Borrar) -->
+        <div class="receta-acciones">
+          <a [routerLink]="['/receta', receta.id]" class="btn-detalle">Ver receta</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>

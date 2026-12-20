@@ -1,0 +1,68 @@
+<section class="detalle-contenedor">
+  <a [routerLink]="['/recetas']" class="btn-volver">← Volver a recetas</a>
+
+  <!-- Mensaje mientras carga -->
+  <p *ngIf="!receta" class="mensaje-carga">Cargando ficha de la receta...</p>
+
+  <!-- Ficha completa cuando llegan los datos -->
+  <article class="ficha-receta" *ngIf="receta">
+    <div class="ficha-cabecera">
+      <img [src]="receta.image" [alt]="receta.name" class="ficha-imagen" />
+
+      <div class="ficha-info-principal">
+        <div class="ficha-badges">
+          <span class="badge-cocina">{{ receta.cuisine }}</span>
+          <span class="badge-dificultad">{{ receta.difficulty }}</span>
+          <span class="badge-tipo" *ngFor="let tipo of receta.mealType">{{ tipo }}</span>
+        </div>
+
+        <h1>{{ receta.name }}</h1>
+
+        <div class="ficha-stats">
+          <div class="stat-item">
+            <strong>⏱️ Preparación</strong>
+            <span>{{ receta.prepTimeMinutes }} min</span>
+          </div>
+          <div class="stat-item">
+            <strong>🔥 Cocción</strong>
+            <span>{{ receta.cookTimeMinutes }} min</span>
+          </div>
+          <div class="stat-item">
+            <strong>🍽️ Raciones</strong>
+            <span>{{ receta.servings }} pers.</span>
+          </div>
+          <div class="stat-item">
+            <strong>⚡ Calorías</strong>
+            <span>{{ receta.caloriesPerServing }} kcal</span>
+          </div>
+          <div class="stat-item">
+            <strong>⭐ Valoración</strong>
+            <span>{{ receta.rating }} / 5</span>
+          </div>
+        </div>
+
+        <!-- Botones CRUD (Edición y Borrado) -->
+        <div class="ficha-acciones">
+          <a [routerLink]="['/editar-receta', receta.id]" class="btn-editar">✏️ Editar receta</a>
+          <button type="button" class="btn-borrar">🗑️ Eliminar receta</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ficha-cuerpo">
+      <div class="ficha-columna">
+        <h2>🥗 Ingredientes</h2>
+        <ul class="lista-ingredientes">
+          <li *ngFor="let ingrediente of receta.ingredients">{{ ingrediente }}</li>
+        </ul>
+      </div>
+
+      <div class="ficha-columna">
+        <h2>👨‍🍳 Preparación</h2>
+        <ol class="lista-pasos">
+          <li *ngFor="let paso of receta.instructions">{{ paso }}</li>
+        </ol>
+      </div>
+    </div>
+  </article>
+</section>
